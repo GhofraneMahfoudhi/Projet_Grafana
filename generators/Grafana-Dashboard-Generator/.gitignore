@@ -1,0 +1,4 @@
+# Liste des fichiers à ignorer pour Git
+.venv/
+__pycache__/
+.env
